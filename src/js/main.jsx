@@ -10,6 +10,9 @@ const root = ReactDOM.createRoot(document.querySelector('#root'));
 
 
 setInterval(() => {
+    
+    console.log("El contador va en: ", counter);
+
     root.render(
         <React.StrictMode>
             <SecondsCounter seconds={counter} />
