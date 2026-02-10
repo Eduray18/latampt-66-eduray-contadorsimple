@@ -1,11 +1,41 @@
-/* 
+body {
+    background-color: #121212;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+.bigCounter {
+    display: flex;
+    background-color: red;
+    color: red;
+    font-size: 85px;
+    padding: 20px;
+    border-radius: 10px;
+}
 
-*/
+.bigCounter div {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 10px;
+    margin: 5px;
+    padding: 10px 20px;
+    min-width: 90px;
+    text-align: center;
+}
+
+.calendar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.purge-title {
+    text-align: center; /* Centra el texto */
+    color: #ff0000;    /* Color rojo */
+    font-family: 'Arial Black', sans-serif;
+    font-size: 50px;
+    margin-top: 50px;  /* Espacio arriba */
+    letter-spacing: 10px; /* Separa las letras para dar miedo */
+}
